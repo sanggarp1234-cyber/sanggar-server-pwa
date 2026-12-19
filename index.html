@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#051610" />
+  <title>SANGGAR SERVER</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icon-192.png" />
+  <style>
+    :root {
+      --bg: #051610;
+      --card: #0c261c;
+      --accent: #19c37d;
+      --text: #eafaf2;
+      --muted: #9bc2b0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .box {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      border: 1px solid rgba(25, 195, 125, 0.25);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    h1 { font-size: 1.35rem; margin-bottom: 6px; }
+    p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    .node {
+      background: rgba(5, 22, 16, 0.7);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .badge { display: inline-block; font-size: 0.75rem; color: var(--accent); font-weight: 700; margin-bottom: 4px; }
+    .name { font-weight: 600; font-size: 0.95rem; }
+    .foot { font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>SANGGAR SERVER</h1>
+    <p>Pemantauan status server SG &amp; ID SANGGAR GROUP secara real-time.</p>
+    <div class="grid">
+      <div class="node">
+        <div class="badge">ONLINE</div>
+        <div class="name">Singapore (SG)</div>
+      </div>
+      <div class="node">
+        <div class="badge">ONLINE</div>
+        <div class="name">Indonesia (ID)</div>
+      </div>
+    </div>
+    <div class="foot">Domain: server.sanggarz.web.id &bull; PWA &amp; TWA Ready</div>
+  </div>
+  <script>
+    const FIREBASE_CONFIG = null;
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
