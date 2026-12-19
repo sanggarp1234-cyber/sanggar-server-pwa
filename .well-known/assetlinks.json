@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.web.sanggarz.server.twa",
+      "sha256_cert_fingerprints": [
+        "7D:E8:35:2C:12:05:4A:A2:87:BD:14:94:EF:D9:9C:03:51:54:79:84:24:8E:5C:60:67:EE:3F:2D:43:09:81:AD"
+      ]
+    }
+  }
+]
